@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner%20linked.webp" alt="Banner" width="100%" />
+<img src="./banner%20profile.jpg" alt="Banner" width="100%" />
 
 <br/><br/>
 

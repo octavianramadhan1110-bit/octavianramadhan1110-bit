@@ -2,35 +2,56 @@
 
 <img src="./banner%20profile.jpg" alt="Banner" width="100%" />
 
-<br/><br/>
+<br/>
 
-<img src="./profile%20icon.png" alt="Avatar" width="100" />
+<h3>Muhamad Octavian Ramadhan</h3>
 
-# Muhamad Octavian Ramadhan
+<p>
+  <sub><b>Information Systems Student</b> · <b>Data Enthusiast</b> · <b>IT & Networking</b></sub>
+  <br/>
+  <sub>Subang, Indonesia — Turning raw data into clear, actionable insights</sub>
+</p>
 
-**Information Systems Student · Data Enthusiast · Security Control Room Ops**
-
-Subang, Indonesia · Turning operational workflows into data-driven insights
+<p>
+  <a href="https://www.linkedin.com/in/USERNAME-LINKEDIN-KAMU" target="_blank"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:octavianramadhan1110@gmail.com"><b>Email</b></a>
+</p>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/USERNAME-LINKEDIN-KAMU" target="_blank">LinkedIn</a> ·
-<a href="mailto:octavianramadhan1110@gmail.com">Email</a>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,vscode,git,github,html,css,bootstrap,linux" alt="Tech Stack" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode,html,css,bootstrap,linux&theme=dark" height="34" alt="Tech Stack" />
 
 </div>
 
----
+<br/>
 
-### About & Current Focus
-* **Data Analytics & Processing** — Mengolah dan menganalisis data menggunakan **Python**, **SQL**, dan **Microsoft Excel**.
-* **Database & Web Fundamentals** — Merancang basis data dan membangun antarmuka web dasar (**HTML, CSS, Bootstrap**).
-* **Tech x Operations** — Menggabungkan latar belakang **TKJ & Security Control Room Operations** dengan teknologi untuk efisiensi operasional.
+```sql
+SELECT
+    major      AS education,
+    background AS foundation,
+    focus      AS learning_path,
+    tools      AS daily_stack
+FROM octavian_profile
+WHERE location = 'Subang, Indonesia';
+
+/*
++---------------+------------------------------------------+
+| education     | Information Systems Student              |
+| foundation    | Computer & Network Engineering (TKJ)     |
+| learning_path | Data Analytics, SQL, Python & Databases  |
+| daily_stack   | Excel, SQL, Python, Git, Web Basics      |
++---------------+------------------------------------------+
+*/
+```
+
+<br/>
+
+| Focus Area | What I'm Building & Exploring |
+| :--- | :--- |
+| **Data & Analytics** | Cleaning, querying, and analyzing datasets using **Excel, SQL, and Python**. |
+| **Database & Systems** | Designing structured databases and connecting technology with business workflows. |
+| **IT & Web Basics** | Strengthening networking fundamentals, troubleshooting, and clean web interfaces. |
 
 <br/>
 

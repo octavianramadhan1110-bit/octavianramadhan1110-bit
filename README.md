@@ -7,9 +7,9 @@
 <h3>Muhamad Octavian Ramadhan</h3>
 
 <p>
-  <b>Information Systems Student</b> · <b>Data Enthusiast</b> · <b>IT & Networking</b>
+  <b>Information Systems Student</b> · <b>Data Enthusiast</b>
   <br/>
-  Subang, Indonesia — Turning raw data into clear, actionable insights
+  Subang, Indonesia — Exploring data analytics, databases, and information systems
 </p>
 
 <p>
@@ -20,36 +20,10 @@
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode,html,css,bootstrap,linux&theme=dark" height="36" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode,html,css,bootstrap,linux&theme=dark" height="34" alt="Tech Stack" />
 
-</div>
+<br/><br/>
 
-<br/>
+<sub><i>Currently focusing on Excel, SQL, and Python for data processing & database fundamentals.</i></sub>
 
-```sql
-SELECT
-    education     AS major,
-    background    AS foundation,
-    current_focus AS learning_path,
-    daily_stack   AS tools
-FROM octavian_profile
-WHERE location = 'Subang, Indonesia';
-
--- education     : Information Systems Student
--- background    : Computer & Network Engineering (TKJ)
--- current_focus : Data Analytics, SQL, Python & Databases
--- daily_stack   : Excel, SQL, Python, Git, Web Basics
-```
-
-<br/>
-
-**What I'm Exploring**
-* **Data & Analytics** — Cleaning, querying, and analyzing datasets using **Excel, SQL, and Python**.
-* **Database & Systems** — Designing structured databases and connecting technology with business workflows.
-* **IT & Web Basics** — Strengthening networking fundamentals, troubleshooting, and clean web interfaces.
-
-<br/>
-
-<div align="center">
-  <i>Learn Deeply. Build Purposefully. Create Impact.</i>
 </div>

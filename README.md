@@ -1,41 +1,39 @@
-## Hi 👋 I'm Muhamad Octavian Ramadhan
+<div align="center">
 
-🎓 Information Systems Student  
-💻 Web Development & System Analysis  
-🔐 Security Control Room Staff  
+<img src="./banner%20linked.webp" alt="Banner" width="100%" />
+
+<br/><br/>
+
+<img src="./profile%20icon.png" alt="Avatar" width="100" />
+
+# Muhamad Octavian Ramadhan
+
+**Information Systems Student · Data Enthusiast · Security Control Room Ops**
+
+Subang, Indonesia · Turning operational workflows into data-driven insights
+
+<br/>
+
+<a href="https://www.linkedin.com/in/USERNAME-LINKEDIN-KAMU" target="_blank">LinkedIn</a> ·
+<a href="mailto:octavianramadhan1110@gmail.com">Email</a>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,vscode,git,github,html,css,bootstrap,linux" alt="Tech Stack" />
+
+<br/><br/>
+
+</div>
 
 ---
 
-### 👨‍💻 About Me
-I am an Information Systems student with a strong interest in technology and web development.
-I am motivated to learn new things and improve my skills through projects and practice.
+### About & Current Focus
+* **Data Analytics & Processing** — Mengolah dan menganalisis data menggunakan **Python**, **SQL**, dan **Microsoft Excel**.
+* **Database & Web Fundamentals** — Merancang basis data dan membangun antarmuka web dasar (**HTML, CSS, Bootstrap**).
+* **Tech x Operations** — Menggabungkan latar belakang **TKJ & Security Control Room Operations** dengan teknologi untuk efisiensi operasional.
 
----
+<br/>
 
-### 🛠️ Tech Stack
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)
-
----
-
-### 📂 Projects
-- Portfolio Website using Bootstrap  
-- Login & Registration Form  
-- Task Management Website  
-
----
-
-### 📫 Contact
-- GitHub: https://github.com/octavianramadhan1110-bit
-
-  ---
-
-### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=octavianramadhan1110-bit&show_icons=true&theme=dark
-)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=octavianramadhan1110-bit&layout=compact)
-
+<div align="center">
+  <sub><i>Learn Deeply. Build Purposefully. Create Impact.</i></sub>
+</div>
